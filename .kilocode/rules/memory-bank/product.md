@@ -1,44 +1,29 @@
-# Product Context: Next.js Starter Template
+# Product Context: Train vs Flight Cost Calculator
 
-## Why This Template Exists
+## Why This Exists
 
-Starting a new Next.js project involves boilerplate setup, configuration decisions, and establishing patterns. This template provides a clean, opinionated starting point that eliminates setup friction and establishes best practices from the start. It's optimized for AI-assisted development, where an AI can quickly extend the template based on user requirements.
+Compare total travel costs between night trains (Nightjet) and flights, accounting for the hidden hotel cost of daytime travel.
 
 ## Problems It Solves
 
-1. **Setup Time**: Eliminates boilerplate configuration (TypeScript, Tailwind, ESLint)
-2. **Decision Fatigue**: Pre-made choices for tooling and patterns
-3. **AI Context**: Memory bank provides persistent context for AI assistants
-4. **Extensibility**: Recipe system for adding common features
-5. **Consistency**: Standardized project structure and conventions
+1. **Hidden Costs**: Shows that daytime train + hotel can be more expensive than overnight train
+2. **Nightjet Pricing**: Manual entry for Nightjet prices (no official API/scraping)
+3. **Group Pricing**: Handles multiple travelers with individual calculations
+4. **Quick Estimates**: Fast comparison for common European routes
 
-## How It Should Work (User Flow)
+## User Flow
 
-1. User starts with this template
-2. User describes what they want to build to AI assistant
-3. AI adds pages, components, and features as needed
-4. AI uses recipes for common additions (database, auth)
-5. User previews changes via hot reload
-6. Iterate until satisfied
-7. Deploy
+1. Enter origin, destination, and travel date
+2. Input Nightjet price manually (from oebb.at/nightjet.com)
+3. Or use Quick Estimate for common routes
+4. Compare three options side-by-side:
+   - Nightjet (overnight train + saves hotel)
+   - Day train + hotel
+   - Flight + hotel
 
-## Key User Experience Goals
+## Key UX Goals
 
-- **Zero to Feature Fast**: Get building immediately, no setup required
-- **AI-Friendly**: Memory bank and recipes make AI assistance effective
-- **Flexible Foundation**: Can become any type of application
-- **Best Practices Built-In**: TypeScript strict mode, ESLint, clean structure
-
-## What This Template Provides
-
-1. **Clean App Structure**: Single page ready for expansion
-2. **Type Safety**: Full TypeScript setup with strict mode
-3. **Modern Styling**: Tailwind CSS 4 ready to use
-4. **Code Quality**: ESLint configured
-5. **Extensibility**: Recipe system for common features
-
-## Integration Points
-
-- **Database**: Use add-database recipe for Drizzle + SQLite
-- **Styling**: Tailwind CSS pre-configured
-- **AI Assistance**: Memory bank for context persistence
+- Simple form-based input
+- Clear cost breakdown visualization
+- Side-by-side comparison
+- Integration hints for real APIs
